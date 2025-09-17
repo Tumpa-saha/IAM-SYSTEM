@@ -1,0 +1,7 @@
+Total Records: 15
+Average Temperature: 55.132
+Max Temperature: 97.55
+Min Temperature: 21.2
+Average Vibration: 2.544666666666667
+Max Vibration: 4.22
+Min Vibration: 0.37
